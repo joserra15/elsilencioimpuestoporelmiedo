@@ -8,7 +8,8 @@ Sitio web oficial del libro *El silencio impuesto por el miedo*, de María Eugen
 ├── index.html          # Página principal
 ├── css/styles.css      # Estilos
 ├── js/main.js          # Interactividad
-└── assets/images/      # Portada, contraportada y favicon
+├── assets/images/      # Portada, contraportada y favicon
+└── assets/video/       # Vídeo promocional de la novela
 ```
 
 ## Desarrollo local
@@ -24,6 +25,8 @@ Visita [http://localhost:8080](http://localhost:8080).
 ## Imágenes del libro
 
 Las portadas están en `assets/images/portada.jpg` y `assets/images/contraportada.jpg`.
+
+El vídeo promocional está en `assets/video/promocional.mp4`.
 
 ## Despliegue
 

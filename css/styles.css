@@ -451,6 +451,48 @@ a:hover {
 }
 
 /* =============================================
+   Vídeo promocional
+   ============================================= */
+
+.section-video {
+  padding: 4.5rem 0 5rem;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(196, 163, 90, 0.14) 0%, transparent 55%),
+    var(--color-brown);
+}
+
+.section-video .section-header {
+  margin-bottom: 2rem;
+}
+
+.section-video .section-label {
+  color: var(--color-gold-light);
+}
+
+.section-video .section-header h2 {
+  color: var(--color-parchment);
+  margin-bottom: 0;
+}
+
+.promo-video {
+  margin: 0 auto;
+  max-width: 960px;
+  background: #000;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(196, 163, 90, 0.28);
+}
+
+.promo-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 848 / 480;
+  background: #000;
+}
+
+/* =============================================
    El libro
    ============================================= */
 
@@ -1371,7 +1413,7 @@ a:hover {
 }
 
 /* Desktop navigation */
-@media (min-width: 769px) {
+@media (min-width: 1101px) {
   .site-nav {
     position: fixed;
     top: 0;
@@ -1389,6 +1431,86 @@ a:hover {
 
   .nav-menu {
     pointer-events: auto;
+    gap: 0;
+  }
+
+  .nav-logo-text {
+    font-size: 0.92rem;
+  }
+
+  .nav-menu a {
+    padding: 0.45rem 0.48rem;
+    font-size: 0.86rem;
+    letter-spacing: 0.01em;
+  }
+}
+
+/* Tablet and narrow desktop: keep the menu in the drawer so it does not cover the brand */
+@media (max-width: 1100px) {
+  .header-inner {
+    gap: 0.75rem;
+  }
+
+  .nav-brand {
+    max-width: calc(100% - 52px);
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .site-nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: min(100%, 320px);
+    height: 100%;
+    background: var(--color-parchment);
+    box-shadow: -8px 0 32px rgba(44, 24, 16, 0.12);
+    transform: translateX(100%);
+    transition: transform var(--transition);
+    padding: calc(var(--header-height) + 1.25rem) 1.25rem 2rem;
+    z-index: 500;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  .site-nav.is-open {
+    transform: translateX(0);
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+  }
+
+  .nav-menu li {
+    border-bottom: 1px solid rgba(139, 115, 85, 0.15);
+  }
+
+  .nav-menu a {
+    font-size: 1.125rem;
+    padding: 1rem 0.25rem;
+    display: block;
+    color: var(--color-brown);
+    -webkit-tap-highlight-color: rgba(139, 26, 26, 0.08);
+    touch-action: manipulation;
+  }
+
+  .nav-menu a:hover,
+  .nav-menu a.active {
+    color: var(--color-red);
+    background: transparent;
+  }
+
+  body.menu-open .site-header {
+    z-index: 501;
   }
 }
 
@@ -1568,6 +1690,10 @@ a:hover {
 
   .section {
     padding: 4rem 0;
+  }
+
+  .section-video {
+    padding: 3.25rem 0 3.5rem;
   }
 
   .hero {

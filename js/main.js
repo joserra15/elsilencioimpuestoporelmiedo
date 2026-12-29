@@ -61,7 +61,7 @@
   });
 
   window.addEventListener('resize', function () {
-    if (window.innerWidth > 768) {
+    if (window.innerWidth > 1100) {
       closeMenu();
     }
   });
@@ -88,7 +88,7 @@
   window.addEventListener('scroll', updateActiveLink, { passive: true });
 
   const fadeElements = document.querySelectorAll(
-    '.section-header, .book-layout, .umbrales-layout, .presentation-layout, .dedication, .purchase-card, .stores-list, .media-list, .media-photos, .author-content, .review-card'
+    '.section-header, .promo-video, .book-layout, .umbrales-layout, .presentation-layout, .dedication, .purchase-card, .stores-list, .media-list, .media-photos, .author-content, .review-card'
   )
 
   fadeElements.forEach(function (el) {
